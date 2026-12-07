@@ -1,0 +1,19 @@
+{
+  "name": "drfaujdar-site",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "knowledge": "node src/knowledge.mjs",
+    "build": "esbuild src/scene.js --bundle --minify --format=iife --loader:.png=dataurl --target=es2020 --legal-comments=eof --outfile=assets/scene.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  }
+}
